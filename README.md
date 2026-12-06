@@ -1,4 +1,4 @@
-# Grabvo releases
+# Grabvo POS downloads
 
 Download pages for the Grabvo apps. Each version is a [release](../../releases) with the installable file and its SHA-256 checksum.
 
